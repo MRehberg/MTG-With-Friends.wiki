@@ -18,6 +18,8 @@ The website will consist of three different pages:
 2. Scoreboard
 3. Decks
 
+![](https://github.com/MRehberg/MTG-With-Friends/blob/master/mtgSiteLayout.png)
+
 # Developers
 
 * M. Rehberg
